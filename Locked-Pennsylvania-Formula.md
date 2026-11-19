@@ -4,6 +4,30 @@
 
 Method origin: the [Cedar County Audit (Nebraska)](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit).
 
+## Pennsylvania equation (final fitted)
+
+**Pennsylvania equation: ΔG = +4.60 + 0.55 × (Democratic registration-share drop, points)**
+
+This is the **locked (primary) Pennsylvania equation**: ordinary least squares across **all 67 counties**, the same all-county fit of ΔG on the registration-share drop used to set each state's own constant. Pennsylvania data only.
+
+| Term | Meaning | Units |
+|---|---|---|
+| ΔG | G 2026\* − G 2022, where G = S − R (see [The equation](#the-equation)) | percentage points |
+| Registration-share drop | R 2022 − R 2026 (Democratic registered ÷ total registered × 100; positive = share fell) | percentage points |
+| +4.60 (constant) | Expected ΔG in a county whose Democratic registration share did not change | percentage points |
+| 0.55 (multiplier) | Added ΔG for each 1 point of registration-share drop | points of ΔG per point of drop |
+
+| Fit | Constant (95% CI) | Multiplier (95% CI) | n | R² |
+|---|---|---|---|---|
+| **Locked: all 67 counties** | **+4.60** (+3.72 to +5.48) | **0.55** (0.29 to 0.81) | 67 | 0.22 |
+| Sensitivity: 8 narrowed-out counties removed | +4.47 (+3.43 to +5.52) | 0.60 (0.29 to 0.91) | 59 | 0.21 |
+
+Narrowed-out counties: Philadelphia, Montgomery, Delaware, Chester, Lackawanna, Fayette, Fulton, Cameron (reasons on [Floor and Ceiling](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Floor-and-Ceiling#counties-to-narrow-out)).
+
+**Regional variant (supplementary, not the locked equation):** one shared multiplier **0.60** with regional constants: Northeast / Lehigh Valley +6.30; Southeast (Philadelphia + collar) +4.76; South Central +4.45; Central / T (rest of state) +3.97; Southwest +3.72 (R² 0.50). See [Reverse Math, Step 4](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Reverse-Math#step-4-regional-constants).
+
+**Worked example (Pike):** registration-share drop 3.18 → expected ΔG = +4.60 + 0.55 × 3.18 = **+6.35**; actual ΔG = **+10.28\*** (2026 unofficial), +3.93 above the line. Computed from unrounded values.
+
 ## The equation
 
 - **S** (Democratic vote share) = Democratic governor votes ÷ governor-race total (all candidates) × 100. *The brief calls for total ballots cast; DOS publishes no county ballots-cast figure for the 2022 or 2026 general election, so the governor-race total stands in. Nebraska found the two denominators give nearly identical ΔG (r = 0.999).*
