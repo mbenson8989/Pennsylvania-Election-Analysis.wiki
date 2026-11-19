@@ -1,12 +1,12 @@
 # Pennsylvania 2022 vs 2026 Governor Race: ΔG Method
 
-**Version 1, built Nov 19 2026 12:22 PM CST**
+**Version 1, built Nov 19 2026 12:23 PM CST**
 
 > **\*2026 figures are UNOFFICIAL.** The Pennsylvania Department of State (DOS) election returns site (electionreturns.pa.gov) lists the November 3, 2026 General Election with status "U" (unofficial) as of Nov 19, 2026 11:52 AM CST; 2026 vote counts are not certified. 2022 figures are DOS official (certified) returns. Governor race. **Denominator:** DOS publishes no county-level "total ballots cast" for the 2022 or 2026 general election, so these pages divide by the **governor-race total** (all governor candidates on the DOS returns; DOS reports no governor write-ins). Registration is the DOS Voter Registration Statistics for the Nov 8, 2022 Election and the Nov 3, 2026 General Election (certified). Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. These pages measure a pattern; they make no claim about intent, fraud or cause.
 
 Method developed by Morissa Benson. It began with the **Cedar County audit in Nebraska** ([Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)): a small county where Democratic governor votes rose while Democratic registration fell. This wiki applies the same county-by-county arithmetic to all 67 Pennsylvania counties using Pennsylvania Department of State numbers only. The Pennsylvania constant is computed from Pennsylvania data only; no other state's constant is reused.
 
-## Pages
+## Contents
 
 1. [Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit): where the method began (Nebraska wiki)
 2. [Reverse Math](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Reverse-Math): statewide, then all 67 counties (largest to smallest population), the Pennsylvania constant and regional constants
@@ -26,7 +26,7 @@ Method developed by Morissa Benson. It began with the **Cedar County audit in Ne
 | Governor-race total (all candidates) | 5,366,179 | 5,019,054\* | -347,125\* |
 | **S** = Dem votes ÷ governor-race total | 56.49% | 60.56%\* | +4.08\* |
 | **R** = Dem registration share | 45.61% | 42.94% | -2.66 |
-| **G** = S − R | +10.88 | +17.62\* | **ΔG = +6.74\**\* |
+| **G** = S − R | +10.88 | +17.62\* | **ΔG = +6.74\*** |
 
 ## Key findings (2026 unofficial\*)
 
