@@ -1,6 +1,6 @@
 # Pennsylvania 2022 vs 2026 Governor Race: ΔG Method
 
-**Version 1, built Nov 19 2026 12:29 PM CST**
+**Version 1, built Nov 19 2026 05:04 PM CST**
 
 > **\*2026 figures are UNOFFICIAL.** The Pennsylvania Department of State (DOS) election returns site (electionreturns.pa.gov) lists the November 3, 2026 General Election with status "U" (unofficial) as of Nov 19, 2026 11:52 AM CST; 2026 vote counts are not certified. 2022 figures are DOS official (certified) returns. Governor race. **Denominator:** DOS publishes no county-level "total ballots cast" for the 2022 or 2026 general election, so these pages divide by the **governor-race total** (all governor candidates on the DOS returns; DOS reports no governor write-ins). Registration is the DOS Voter Registration Statistics for the Nov 8, 2022 Election and the Nov 3, 2026 General Election (certified). Votes are votes for the Democratic candidate, not a count of registered Democrats who voted. These pages measure a pattern; they make no claim about intent, fraud or cause.
 
@@ -13,6 +13,7 @@ Method developed by Morissa Benson. It began with the **Cedar County audit in Ne
 3. [Locked Pennsylvania Formula](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Locked-Pennsylvania-Formula): the equation, with a blank fill-in template and a worked example
 4. [Floor and Ceiling](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Floor-and-Ceiling): floor and ceiling counties, the Texas-style over-ballot check, counties to narrow out
 5. [Graphs](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Graphs): slope chart, stacked bars, ΔG by population order, constant scatter, ceiling/floor bars, over-ballot check
+6. [Pennsylvania County PDF Information](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Pennsylvania-County-PDF-Information): all 67 counties in one downloadable PDF (registration, votes and ballots, 2022 vs 2026\*)
 
 ## Statewide at a glance
 
