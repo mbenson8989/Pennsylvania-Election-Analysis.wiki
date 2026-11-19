@@ -17,7 +17,7 @@ Method origin: the [Cedar County Audit (Nebraska)](https://github.com/mbenson898
 
 ## Blank template
 
-| Line | Item | 2022 | 2026* |
+| Line | Item | 2022 | 2026\* |
 |---|---|---|---|
 | 1 | Democratic governor votes | ______ | ______ |
 | 2 | Governor-race total (all candidates) | ______ | ______ |
@@ -42,21 +42,21 @@ Method origin: the [Cedar County Audit (Nebraska)](https://github.com/mbenson898
 
 ## Worked example: Pike (ceiling county)
 
-| Line | Item | 2022 | 2026* |
+| Line | Item | 2022 | 2026\* |
 |---|---|---|---|
-| 1 | Democratic governor votes | 10,339 | 11,699* |
-| 2 | Governor-race total | 25,133 | 24,253* |
-| 3 | S | 41.14 | 48.24* |
+| 1 | Democratic governor votes | 10,339 | 11,699\* |
+| 2 | Governor-race total | 25,133 | 24,253\* |
+| 3 | S | 41.14 | 48.24\* |
 | 4 | Democratic registered | 14,285 | 13,719 |
 | 5 | Total registered | 44,667 | 47,641 |
 | 6 | R | 31.98 | 28.80 |
-| 7 | G | +9.16 | +19.44* |
-| 8 | ΔG | | +10.28* |
+| 7 | G | +9.16 | +19.44\* |
+| 8 | ΔG | | +10.28\* |
 | 9 | Registration-share change | | -3.18 |
 | 10 | Registration fell? | | Yes |
-| 11 | Residual | | +7.10* |
-| 12 | Implied votes | | +1,722* |
-| 13 | Gap in votes | | +1,770* |
+| 11 | Residual | | +7.10\* |
+| 12 | Implied votes | | +1,722\* |
+| 13 | Gap in votes | | +1,770\* |
 | 14 | Expected ΔG from PA constant | | +6.35 (actual is +3.93 above) |
 
 Residual and implied votes are computed from unrounded shares.

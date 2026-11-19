@@ -24,43 +24,43 @@ Every Pennsylvania county falls between those two. Unlike Nebraska, no Pennsylva
 
 ## Baseline floor detail
 
-| County | Population | Dem reg share 2022 | Dem vote share 2022 | G 2022 | G 2026* | ΔG* | Dem reg 2022 → 2026 | Dem gov votes 2022 → 2026* |
+| County | Population | Dem reg share 2022 | Dem vote share 2022 | G 2022 | G 2026\* | ΔG\* | Dem reg 2022 → 2026 | Dem gov votes 2022 → 2026\* |
 |---|---|---|---|---|---|---|---|---|
-| Somerset | 72,004 | 25.46% | 29.08% | +3.62 | +10.36* | **+6.74*** | 12,435 → 10,516 | 9,473 → 8,608* |
-| Bedford | 47,480 | 18.73% | 21.25% | +2.51 | +8.22* | **+5.70*** | 6,178 → 5,276 | 4,721 → 4,570* |
-| Jefferson | 43,255 | 22.60% | 28.27% | +5.67 | +11.90* | **+6.23*** | 6,357 → 5,478 | 5,038 → 4,722* |
-| Potter | 15,897 | 18.58% | 21.29% | +2.71 | +9.71* | **+7.00*** | 2,043 → 1,754 | 1,513 → 1,594* |
-| Fulton | 14,483 | 17.57% | 17.94% | +0.37 | +5.62* | **+5.24*** | 1,604 → 1,476 | 1,128 → 1,015* |
+| Somerset | 72,004 | 25.46% | 29.08% | +3.62 | +10.36\* | **+6.74**\* | 12,435 → 10,516 | 9,473 → 8,608\* |
+| Bedford | 47,480 | 18.73% | 21.25% | +2.51 | +8.22\* | **+5.70**\* | 6,178 → 5,276 | 4,721 → 4,570\* |
+| Jefferson | 43,255 | 22.60% | 28.27% | +5.67 | +11.90\* | **+6.23**\* | 6,357 → 5,478 | 5,038 → 4,722\* |
+| Potter | 15,897 | 18.58% | 21.29% | +2.71 | +9.71\* | **+7.00**\* | 2,043 → 1,754 | 1,513 → 1,594\* |
+| Fulton | 14,483 | 17.57% | 17.94% | +0.37 | +5.62\* | **+5.24**\* | 1,604 → 1,476 | 1,128 → 1,015\* |
 
 ## Baseline ceiling detail
 
-| County | Population | Dem reg share 2022 | Dem vote share 2022 | G 2022 | G 2026* | ΔG* | Dem reg 2022 → 2026 | Dem gov votes 2022 → 2026* |
+| County | Population | Dem reg share 2022 | Dem vote share 2022 | G 2022 | G 2026\* | ΔG\* | Dem reg 2022 → 2026 | Dem gov votes 2022 → 2026\* |
 |---|---|---|---|---|---|---|---|---|
-| Philadelphia | 1,574,281 | 75.35% | 85.68% | +10.32 | +17.76* | **+7.44*** | 807,897 → 787,858 | 426,885 → 443,103* |
-| Allegheny | 1,225,035 | 56.87% | 68.68% | +11.81 | +16.49* | **+4.69*** | 534,256 → 508,722 | 393,386 → 372,994* |
-| Montgomery | 877,643 | 50.20% | 69.18% | +18.97 | +23.62* | **+4.65*** | 304,890 → 308,473 | 285,712 → 286,373* |
-| Delaware | 580,937 | 49.89% | 67.83% | +17.94 | +23.04* | **+5.10*** | 207,210 → 205,169 | 170,162 → 171,146* |
-| Chester | 557,116 | 41.93% | 62.32% | +20.39 | +26.29* | **+5.90*** | 160,320 → 162,997 | 160,796 → 165,916* |
+| Philadelphia | 1,574,281 | 75.35% | 85.68% | +10.32 | +17.76\* | **+7.44**\* | 807,897 → 787,858 | 426,885 → 443,103\* |
+| Allegheny | 1,225,035 | 56.87% | 68.68% | +11.81 | +16.49\* | **+4.69**\* | 534,256 → 508,722 | 393,386 → 372,994\* |
+| Montgomery | 877,643 | 50.20% | 69.18% | +18.97 | +23.62\* | **+4.65**\* | 304,890 → 308,473 | 285,712 → 286,373\* |
+| Delaware | 580,937 | 49.89% | 67.83% | +17.94 | +23.04\* | **+5.10**\* | 207,210 → 205,169 | 170,162 → 171,146\* |
+| Chester | 557,116 | 41.93% | 62.32% | +20.39 | +26.29\* | **+5.90**\* | 160,320 → 162,997 | 160,796 → 165,916\* |
 
 ## ΔG ceiling detail (top 5)
 
-| County | Population | Dem reg share 2022 | Dem vote share 2022 | G 2022 | G 2026* | ΔG* | Dem reg 2022 → 2026 | Dem gov votes 2022 → 2026* |
+| County | Population | Dem reg share 2022 | Dem vote share 2022 | G 2022 | G 2026\* | ΔG\* | Dem reg 2022 → 2026 | Dem gov votes 2022 → 2026\* |
 |---|---|---|---|---|---|---|---|---|
-| Monroe | 167,179 | 44.98% | 54.41% | +9.43 | +19.47* | **+10.04*** | 51,421 → 49,274 | 32,009 → 37,246* |
-| Mercer | 107,860 | 36.77% | 40.33% | +3.56 | +12.73* | **+9.17*** | 26,600 → 23,245 | 18,282 → 17,432* |
-| Carbon | 65,868 | 35.19% | 40.90% | +5.71 | +14.80* | **+9.08*** | 15,560 → 14,120 | 10,743 → 11,207* |
-| Pike | 62,808 | 31.98% | 41.14% | +9.16 | +19.44* | **+10.28*** | 14,285 → 13,719 | 10,339 → 11,699* |
-| Greene | 33,885 | 40.37% | 39.14% | -1.23 | +8.05* | **+9.28*** | 8,909 → 7,323 | 5,142 → 4,578* |
+| Monroe | 167,179 | 44.98% | 54.41% | +9.43 | +19.47\* | **+10.04**\* | 51,421 → 49,274 | 32,009 → 37,246\* |
+| Mercer | 107,860 | 36.77% | 40.33% | +3.56 | +12.73\* | **+9.17**\* | 26,600 → 23,245 | 18,282 → 17,432\* |
+| Carbon | 65,868 | 35.19% | 40.90% | +5.71 | +14.80\* | **+9.08**\* | 15,560 → 14,120 | 10,743 → 11,207\* |
+| Pike | 62,808 | 31.98% | 41.14% | +9.16 | +19.44\* | **+10.28**\* | 14,285 → 13,719 | 10,339 → 11,699\* |
+| Greene | 33,885 | 40.37% | 39.14% | -1.23 | +8.05\* | **+9.28**\* | 8,909 → 7,323 | 5,142 → 4,578\* |
 
 ## ΔG floor detail (bottom 5)
 
-| County | Population | Dem reg share 2022 | Dem vote share 2022 | G 2022 | G 2026* | ΔG* | Dem reg 2022 → 2026 | Dem gov votes 2022 → 2026* |
+| County | Population | Dem reg share 2022 | Dem vote share 2022 | G 2022 | G 2026\* | ΔG\* | Dem reg 2022 → 2026 | Dem gov votes 2022 → 2026\* |
 |---|---|---|---|---|---|---|---|---|
-| Cumberland | 277,270 | 34.49% | 52.86% | +18.37 | +22.62* | **+4.25*** | 64,310 → 62,771 | 61,319 → 64,917* |
-| Crawford | 81,792 | 30.41% | 38.41% | +7.99 | +11.91* | **+3.91*** | 16,120 → 14,483 | 12,609 → 11,374* |
-| Perry | 46,806 | 20.93% | 34.15% | +13.22 | +16.50* | **+3.28*** | 6,258 → 6,058 | 6,912 → 6,425* |
-| Juniata | 23,403 | 21.05% | 28.27% | +7.22 | +11.08* | **+3.87*** | 2,954 → 2,546 | 2,761 → 2,396* |
-| Cameron | 4,211 | 27.25% | 33.81% | +6.56 | +10.39* | **+3.83*** | 818 → 662 | 639 → 537* |
+| Cumberland | 277,270 | 34.49% | 52.86% | +18.37 | +22.62\* | **+4.25**\* | 64,310 → 62,771 | 61,319 → 64,917\* |
+| Crawford | 81,792 | 30.41% | 38.41% | +7.99 | +11.91\* | **+3.91**\* | 16,120 → 14,483 | 12,609 → 11,374\* |
+| Perry | 46,806 | 20.93% | 34.15% | +13.22 | +16.50\* | **+3.28**\* | 6,258 → 6,058 | 6,912 → 6,425\* |
+| Juniata | 23,403 | 21.05% | 28.27% | +7.22 | +11.08\* | **+3.87**\* | 2,954 → 2,546 | 2,761 → 2,396\* |
+| Cameron | 4,211 | 27.25% | 33.81% | +6.56 | +10.39\* | **+3.83**\* | 818 → 662 | 639 → 537\* |
 
 ## Texas-style over-ballot check
 
@@ -103,7 +103,7 @@ Rule: Cook's distance above 4/n (0.060) in the constant fit or either forward fi
 | Lackawanna | Northeast / Lehigh Valley | 0.020 / 0.070 / 0.067 | High influence in both forward fits (2022 G +5.6 on 55.7% Democratic registration, well below the forward-fit line). |
 | Fayette | Southwest | 0.001 / 0.096 / 0.061 | Largest Democratic registration-share drop in the state (7.35 points), so it sets the right end of the constant line; high influence in the 2022 forward fit. |
 | Fulton | Central / T (rest of state) | 0.004 / 0.052 / 0.067 | Baseline floor: lowest 2022 Democratic vote share in the state (17.9%). High influence in both forward fits. |
-| Cameron | Central / T (rest of state) | 0.060 / 0.001 / 0.007 | Smallest county (population 4,211; 1,611 governor votes in 2026*). The only county where the Democratic vote share fell (−0.48), and the one county above the influence cutoff in the constant fit (Cook's D 0.060). |
+| Cameron | Central / T (rest of state) | 0.060 / 0.001 / 0.007 | Smallest county (population 4,211; 1,611 governor votes in 2026\*). The only county where the Democratic vote share fell (−0.48), and the one county above the influence cutoff in the constant fit (Cook's D 0.060). |
 
 Data caveats (kept in all tables, flagged): **Lawrence** 2022, the DOS results site (official, used here) shows 105 more Democratic and 140 more Republican governor votes than the DOS 2022 bulk precinct file; **Warren** 2022 differs by 1 minor-party vote. Six counties' 2022 registration in the DOS bulk precinct file differs from the DOS election-day PDF used here (Bucks, Cumberland, Juniata, Montgomery, Snyder, Somerset), a different snapshot.
 
