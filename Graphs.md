@@ -50,6 +50,12 @@ Method origin: the [Cedar County Audit (Nebraska)](https://github.com/mbenson898
 
 *(D + R) ÷ governor-race total (top) and ÷ registered voters (bottom), both years. No county crosses 100%.*
 
+## 8. Share equation (S vs D)
+
+![S = m × (D/100) + b for all 67 counties: 2022 S = 11.76 × (D/100) +4.66; 2026 S = 20.33 × (D/100) +8.73.](https://raw.githubusercontent.com/mbenson8989/Pennsylvania-Election-Analysis/main/PA_Share_Equation_S_vs_D_Forward_Fit.png)
+
+*S = m × (D/100) + b for all 67 counties: 2022 S = 11.76 × (D/100) +4.66; 2026\* S = 20.33 × (D/100) +8.73.*
+
 
 ---
 **Related:** [Reverse Math](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Reverse-Math) · [Floor and Ceiling](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Floor-and-Ceiling) · [Locked Pennsylvania Formula](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Locked-Pennsylvania-Formula) · [Home](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Home) · [Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)

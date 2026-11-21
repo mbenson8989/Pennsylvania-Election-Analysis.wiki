@@ -28,6 +28,32 @@ Narrowed-out counties: Philadelphia, Montgomery, Delaware, Chester, Lackawanna, 
 
 **Worked example (Pike):** registration-share drop 3.18 → expected ΔG = +4.60 + 0.55 × 3.18 = **+6.35**; actual ΔG = **+10.28\*** (2026 unofficial), +3.93 above the line. Computed from unrounded values.
 
+## Pennsylvania share equation (S = m × D/100 + b)
+
+The share version of the locked formula, fitted by ordinary least squares across **all 67 counties**, Pennsylvania DOS data only:
+
+- **D** = Democratic registration share, percent (0–100): Democratic registered ÷ total registered × 100 (DOS election-day registration statistics)
+- **S** = surplus, percentage points: Democratic governor vote share (Democratic votes ÷ governor-race total × 100) minus D. This is the same number as **G** below.
+
+**2026\* Pennsylvania share equation: S = 20.33 × (D/100) +8.73**
+
+**2022 Pennsylvania share equation: S = 11.76 × (D/100) +4.66**
+
+| Year | Multiplier m | Offset b | R² | Mean absolute residual | Largest residual | Counties within ±2 / ±5 pts | n |
+|---|---|---|---|---|---|---|---|
+| 2022 (official) | 11.76 | +4.66 | 0.07 | 3.54 pts | Fayette -11.32 | 28 / 49 | 67 |
+| 2026\* (unofficial) | 20.33 | +8.73 | 0.24 | 3.06 pts | Fayette -9.22 | 22 / 55 | 67 |
+
+**Worked example (Philadelphia, 2026\*):** D = 71.34 → predicted S = 20.33 × 0.7134 +8.73 = **+23.24**; actual S = **+17.76\***; residual -5.48. Computed from unrounded values.
+
+How well it fits: registration share explains about 7% (2022) and 24% (2026\*) of the county-to-county differences in S, so the line is a weak predictor for any single county; the typical county sits about 3 points off it. Fayette is the farthest below the line in both years. The line moved up and steepened from 2022 to 2026\* (the ΔG equation above measures that change directly).
+
+Verified two ways: an independent script re-parsed the raw DOS files and refit the line with exact arithmetic; it matches the main analysis (statsmodels on the verified county table) to within 1e-9 for m, b and R² in both years, and every county residual matches the values behind the charts. Report: [verification/share_fit_check.json](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/blob/main/verification/share_fit_check.json).
+
+![S against D for all 67 counties with the fitted share line, 2022 (left) and 2026 (right); largest residual (Fayette) labeled.](https://raw.githubusercontent.com/mbenson8989/Pennsylvania-Election-Analysis/main/PA_Share_Equation_S_vs_D_Forward_Fit.png)
+
+*S against D for all 67 counties with the fitted share line, 2022 (left) and 2026\* (right); largest residual (Fayette) labeled.*
+
 ## The equation
 
 - **S** (Democratic vote share) = Democratic governor votes ÷ governor-race total (all candidates) × 100. *The brief calls for total ballots cast; DOS publishes no county ballots-cast figure for the 2022 or 2026 general election, so the governor-race total stands in. Nebraska found the two denominators give nearly identical ΔG (r = 0.999).*
