@@ -8,6 +8,8 @@ Method developed by Morissa Benson. It began with the **Cedar County audit in Ne
 
 ## Contents
 
+New here? Start with the [plain-language guide (README)](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/README).
+
 1. [Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit): where the method began (Nebraska wiki)
 2. [Reverse Math](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Reverse-Math): statewide, then all 67 counties (largest to smallest population), the Pennsylvania constant and regional constants
 3. [Locked Pennsylvania Formula](https://github.com/mbenson8989/Pennsylvania-Election-Analysis/wiki/Locked-Pennsylvania-Formula): the equation, with a blank fill-in template and a worked example
